@@ -2,13 +2,19 @@
 
 > Independent, reproducible measurement of post-quantum cryptography adoption across the public internet.
 
-[![Latest report](https://img.shields.io/badge/Latest-September%202026-7c3aed)](./report_2026-09-03.md)
+[![Latest report](https://img.shields.io/badge/Latest-October%202026-7c3aed)](./report_2026-10-02.md)
 [![Methodology](https://img.shields.io/badge/Methodology-open-10b981)](./report_2026-09-03.md)
 [![Data](https://img.shields.io/badge/Data-CC--BY--4.0-06b6d4)](./LICENSE)
 
 ---
 
 ## Latest report
+
+**[Global PQ Readiness Index — October 2026](./report_2026-10-02.md)**
+
+Out-of-cycle one-month re-run, same probe, same 350-host list. On the 303 hosts that answered in both September and October, hybrid ML-KEM went from 84.2% to 85.1%, so it's been a month in which almost nothing moved. Raw output for this run and for the 3 September run is in this repository with positional ids only.
+
+### September 2026 report
 
 **[Global PQ Readiness Index — September 2026](./report_2026-09-03.md)**
 
@@ -44,7 +50,7 @@ What it does not prove is stated in the report at the same length as what it doe
 
 ## What this is
 
-An independent, methodology-transparent measurement of post-quantum cryptography deployment on the public internet. Three scheduled runs so far — April, May and September 2026 — against one unchanged 350-host list; the next scheduled run is due in December. Out-of-cycle probes are published when the methodology improves materially (the May 2026 update added `SecP256r1MLKEM768` probe coverage) **or when a published figure is re-checked** (the 14 September 2026 verification probe below).
+An independent, methodology-transparent measurement of post-quantum cryptography deployment on the public internet. Three scheduled runs so far — April, May and September 2026 — against one unchanged 350-host list; the next scheduled run is due in December. Out-of-cycle probes are published when the methodology improves materially (the May 2026 update added `SecP256r1MLKEM768` probe coverage) **or when a published figure is re-checked** (the 14 September 2026 verification probe below). 2 October 2026: an out-of-cycle one-month re-run. The next scheduled run is still December.
 
 **From September 2026 onward this index publishes sector aggregates, not host-level results.** Earlier per-host files remain in this repository rather than being quietly removed.
 
@@ -55,9 +61,9 @@ Active TLS 1.3 ClientHello probes, two-stage to handle servers that support MLKE
 
 ### Verification probe, 14 September 2026
 
-The September report is dated 3 September 2026. **The per-host results file for that run was not
-archived**, so the figures in it could not be re-derived from this repository. Rather than leave that
-gap unstated, the same probe was re-run against the same unchanged 350-host list on 14 September 2026
+The September report is dated 3 September 2026. **Correction, 2 October 2026.** An earlier version of this section said the per-host file for the 3 September run was not archived. It was: it sat in our working repository, committed two minutes after the run, but was never copied here. It is now published as [`results_20260903_063326.csv`](./results_20260903_063326.csv), with positional ids. Re-deriving the September report from it plus the April and May files gives the same figures: 293-host cohort, 147 / 150 / 252, banking 47 of 50. The 14 September verification file stays as published.
+
+The same probe was re-run against the same unchanged 350-host list on 14 September 2026
 and the raw output published as
 [`results_20260914_112705.csv`](./results_20260914_112705.csv).
 
@@ -122,8 +128,11 @@ The probe accepts as PQ-safe any server that selects either `X25519MLKEM768` (IA
 
 | File | Description |
 |---|---|
-| [`report_2026-09-03.md`](./report_2026-09-03.md) | **Latest** — September 2026 report (third run) |
+| [`report_2026-10-02.md`](./report_2026-10-02.md) | **Latest** — October 2026 report (out-of-cycle one-month re-run) |
+| [`report_2026-09-03.md`](./report_2026-09-03.md) | September 2026 report (third run) |
 | [`aggregate_by_sector_2026.csv`](./aggregate_by_sector_2026.csv) | Per-sector aggregate counts, all three runs (no host column) |
+| [`results_20261002_031250.csv`](./results_20261002_031250.csv) | Raw probe results, 2 October 2026 (350 rows) |
+| [`results_20260903_063326.csv`](./results_20260903_063326.csv) | Raw probe results, 3 September 2026 (350 rows, published 2 October 2026) |
 | [`results_20260510_144226.csv`](./results_20260510_144226.csv) | Raw probe results, May 2026 (350 rows) |
 | [`results_20260423_112838.csv`](./results_20260423_112838.csv) | Raw probe results, April 2026 |
 | [`results_20260914_112705.csv`](./results_20260914_112705.csv) | Raw probe results, 14 September 2026 **verification probe** (350 rows) |
