@@ -2,13 +2,19 @@
 
 > Independent, reproducible measurement of post-quantum cryptography adoption across the public internet.
 
-[![Latest report](https://img.shields.io/badge/Latest-October%202026-7c3aed)](./report_2026-10-02.md)
+[![Latest report](https://img.shields.io/badge/Latest-December%202026-7c3aed)](./report_2026-12-27.md)
 [![Methodology](https://img.shields.io/badge/Methodology-open-10b981)](./report_2026-09-03.md)
 [![Data](https://img.shields.io/badge/Data-CC--BY--4.0-06b6d4)](./LICENSE)
 
 ---
 
 ## Latest report
+
+**[Global PQ Readiness Index — December 2026](./report_2026-12-27.md)**
+
+Scheduled December run, same probe, same 350-host list. On the 298 hosts that answered in both September and December, hybrid ML-KEM went from 254 to 278 (85.2% to 93.3%); 24 hosts moved from classical to hybrid and none moved back. On the 287 hosts that answered all four scheduled runs: 51.2% → 52.3% → 87.1% → 95.1%. Across all December answers, counting the 25 hosts that reject every offered group as non-PQ: 290 of 335, 86.6%. This run publishes sector counts only, no per-host file.
+
+### October 2026 report
 
 **[Global PQ Readiness Index — October 2026](./report_2026-10-02.md)**
 
@@ -50,7 +56,7 @@ What it does not prove is stated in the report at the same length as what it doe
 
 ## What this is
 
-An independent, methodology-transparent measurement of post-quantum cryptography deployment on the public internet. Three scheduled runs so far — April, May and September 2026 — against one unchanged 350-host list; the next scheduled run is due in December. Out-of-cycle probes are published when the methodology improves materially (the May 2026 update added `SecP256r1MLKEM768` probe coverage) **or when a published figure is re-checked** (the 14 September 2026 verification probe below). 2 October 2026: an out-of-cycle one-month re-run. The next scheduled run is still December.
+An independent, methodology-transparent measurement of post-quantum cryptography deployment on the public internet. Four scheduled runs so far — April, May, September and December 2026 — against one unchanged 350-host list; no date is set for the next run. Out-of-cycle probes are published when the methodology improves materially (the May 2026 update added `SecP256r1MLKEM768` probe coverage) **or when a published figure is re-checked** (the 14 September 2026 verification probe below). 2 October 2026: an out-of-cycle one-month re-run. The December run is published above.
 
 **From September 2026 onward this index publishes sector aggregates, not host-level results.** Earlier per-host files remain in this repository rather than being quietly removed.
 
@@ -128,9 +134,10 @@ The probe accepts as PQ-safe any server that selects either `X25519MLKEM768` (IA
 
 | File | Description |
 |---|---|
-| [`report_2026-10-02.md`](./report_2026-10-02.md) | **Latest** — October 2026 report (out-of-cycle one-month re-run) |
+| [`report_2026-12-27.md`](./report_2026-12-27.md) | **Latest** — December 2026 report (scheduled run) |
+| [`report_2026-10-02.md`](./report_2026-10-02.md) | October 2026 report (out-of-cycle one-month re-run) |
 | [`report_2026-09-03.md`](./report_2026-09-03.md) | September 2026 report (third run) |
-| [`aggregate_by_sector_2026.csv`](./aggregate_by_sector_2026.csv) | Per-sector aggregate counts, all three runs (no host column) |
+| [`aggregate_by_sector_2026.csv`](./aggregate_by_sector_2026.csv) | Per-sector aggregate counts, all runs through December 2026 (no host column) |
 | [`results_20261002_031250.csv`](./results_20261002_031250.csv) | Raw probe results, 2 October 2026 (350 rows) |
 | [`results_20260903_063326.csv`](./results_20260903_063326.csv) | Raw probe results, 3 September 2026 (350 rows, published 2 October 2026) |
 | [`results_20260510_144226.csv`](./results_20260510_144226.csv) | Raw probe results, May 2026 (350 rows) |

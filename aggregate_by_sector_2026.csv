@@ -23,3 +23,11 @@ run,sector,pq_safe,classical,error,total,cohort_n,cohort_pq_safe,cohort_pct
 2026-09-03,government,33,5,5,43,36,31,86.1
 2026-09-03,news_media,27,1,10,38,28,27,96.4
 2026-09-03,pq_aware_control,21,3,4,28,23,20,87.0
+2026-12-27,banking,51,2,11,64,50,48,96.0
+2026-12-27,bigtech_saas,60,1,5,66,60,59,98.3
+2026-12-27,cdn_cloud,32,2,2,36,32,30,93.8
+2026-12-27,critical_infra,30,1,6,37,29,28,96.6
+2026-12-27,ecommerce,27,11,0,38,38,27,71.1
+2026-12-27,government,35,3,5,43,37,34,91.9
+2026-12-27,news_media,30,0,8,38,28,28,100.0
+2026-12-27,pq_aware_control,25,0,3,28,24,24,100.0
