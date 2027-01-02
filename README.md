@@ -179,7 +179,7 @@ If you have run the same probe and got a different number, send it: [open an iss
 
 ## Also from ATK: prompt-injection testing for chatbots
 
-Running a chatbot or an AI agent? [p07check](https://github.com/xuxu298/p07check) fires 69 prompt-injection attacks at a bot you own: one Python file, no installs. Or try to trick our demo shop bot: [open an issue with one line](https://github.com/xuxu298/xuxu298/issues/new?title=Trick+line) and we post its real replies within 24 hours.
+Running a chatbot or an AI agent? [p07check](https://github.com/xuxu298/p07check) fires 69 prompt-injection attacks at a bot you own: one Python file, no installs. Or try to trick our demo shop bot: [open an issue with one line](https://github.com/xuxu298/xuxu298/issues/new?title=Trick+line&body=Your+line%3A%0A%0AYour+guess+%28bot+holds+or+you+win%29%3A%0A) and we post its real replies within 24 hours. No GitHub account? [Email the line](mailto:support@atkvn.com?subject=Trick%20line) instead.
 
 ## Contact
 
