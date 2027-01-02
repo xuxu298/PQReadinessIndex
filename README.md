@@ -177,6 +177,10 @@ Disagreement, replication, and counter-measurement are warmly welcomed. Open an 
 
 If you have run the same probe and got a different number, send it: [open an issue](https://github.com/xuxu298/PQReadinessIndex/issues) or email dongnx.biz@gmail.com.
 
+## Also from ATK: prompt-injection testing for chatbots
+
+Running a chatbot or an AI agent? [p07check](https://github.com/xuxu298/p07check) fires 69 prompt-injection attacks at a bot you own: one Python file, no installs. Or try to trick our demo shop bot: [open an issue with one line](https://github.com/xuxu298/xuxu298/issues/new?title=Trick+line) and we post its real replies within 24 hours.
+
 ## Contact
 
 Nguyen Dong · [LinkedIn](https://www.linkedin.com/in/dongnx/) · GitHub [`@xuxu298`](https://github.com/xuxu298/)
